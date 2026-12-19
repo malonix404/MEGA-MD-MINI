@@ -1,7 +1,7 @@
 
 # MEGA MD MINI
 
-A compact WhatsApp multi-device bot by **DEV MALONE INC**.
+A compact WhatsApp multi-device bot by **DEV MALONE**.
 
 ## Requirements
 

@@ -1,0 +1,28 @@
+{
+  "name": "mega-md-mini",
+  "description": "Compact MEGA MD WhatsApp bot",
+  "repository": "https://github.com/malonix404/MEGA-MD-MINI",
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "bot"
+  ],
+  "env": {
+    "OWNER_NUMBER": {
+      "description": "Bot owner's WhatsApp number with country code, digits only",
+      "required": true
+    },
+    "PAIRING_NUMBER": {
+      "description": "WhatsApp number to link",
+      "required": false
+    },
+    "PREFIX": {
+      "description": "Command prefix",
+      "value": "."
+    },
+    "TIMEZONE": {
+      "description": "IANA timezone",
+      "value": "Africa/Harare"
+    }
+  }
+}
